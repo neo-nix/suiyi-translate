@@ -1,0 +1,165 @@
+{
+  "version": "0.2.0",
+  "testedAt": "2026-12-12T14:34:11.274Z",
+  "network": "existing macOS system proxy",
+  "requests": [
+    {
+      "origin": "https://translate.googleapis.com",
+      "status": 429
+    },
+    {
+      "origin": "https://api.mymemory.translated.net",
+      "status": 200
+    },
+    {
+      "origin": "https://api.mymemory.translated.net",
+      "status": 200
+    },
+    {
+      "origin": "https://dict.youdao.com",
+      "status": 200
+    },
+    {
+      "origin": "https://dict.youdao.com",
+      "status": 200
+    },
+    {
+      "origin": "https://dict.youdao.com",
+      "status": 200
+    },
+    {
+      "origin": "https://dict.youdao.com",
+      "status": 200
+    },
+    {
+      "origin": "https://dict.youdao.com",
+      "status": 200
+    },
+    {
+      "origin": "https://dict.youdao.com",
+      "status": 200
+    },
+    {
+      "origin": "https://api.dictionaryapi.dev",
+      "status": 200
+    }
+  ],
+  "results": [
+    {
+      "test": "sentence with free fallback",
+      "passed": true,
+      "sourceText": "In addition, maps help us find our way.",
+      "translatedText": "此外，地图还能帮助我们找到方向。",
+      "provider": "mymemory"
+    },
+    {
+      "test": "independent MyMemory free source",
+      "passed": true,
+      "sourceText": "Maps show us the way.",
+      "translatedText": "地图为我们指明方向。",
+      "provider": "mymemory"
+    },
+    {
+      "test": "addition",
+      "passed": true,
+      "headword": "addition",
+      "matchedAs": "exact",
+      "ipa": [
+        {
+          "ipa": "/əˈdɪʃn/",
+          "locale": "en-GB"
+        },
+        {
+          "ipa": "/əˈdɪʃn/",
+          "locale": "en-US"
+        }
+      ],
+      "compactSenses": [
+        {
+          "partOfSpeech": "n.",
+          "text": "增加物，新增人员；增加；加法；（建筑物的）扩建部分"
+        }
+      ]
+    },
+    {
+      "test": "maps",
+      "passed": true,
+      "headword": "map",
+      "matchedAs": "base-form",
+      "ipa": [
+        {
+          "ipa": "/mæp/",
+          "locale": "en-GB"
+        },
+        {
+          "ipa": "/mæp/",
+          "locale": "en-US"
+        }
+      ],
+      "compactSenses": [
+        {
+          "partOfSpeech": "n.",
+          "text": "地图；分布图；（基因）图谱，染色体图；天体图；映射；<非正式>脸，面孔"
+        },
+        {
+          "partOfSpeech": "v.",
+          "text": "绘制……的地图；了解信息；详细安排；映射；与……有关，与……有联系；使（基因）在染色体上定位"
+        },
+        {
+          "partOfSpeech": "释义",
+          "text": "【名】 （Map）（美）马普（人名）"
+        }
+      ]
+    },
+    {
+      "test": "encapsulates",
+      "passed": true,
+      "headword": "encapsulate",
+      "matchedAs": "base-form",
+      "ipa": [
+        {
+          "ipa": "/ɪnˈkæpsjuleɪt; ɪnˈkæpsjʊleɪt; ɪnˈkæpsjəleɪt/",
+          "locale": "en-GB"
+        },
+        {
+          "ipa": "/ɪnˈkæpsjuleɪt; ɪnˈkæpsəˌleɪt/",
+          "locale": "en-US"
+        }
+      ],
+      "compactSenses": [
+        {
+          "partOfSpeech": "vt.",
+          "text": "简要描述，概括；用胶囊（或囊状物）装，封装；封装（信息，信号）；为（软件，硬件）提供接口（或界面）"
+        }
+      ]
+    },
+    {
+      "test": "plumbing",
+      "passed": true,
+      "headword": "plumbing",
+      "matchedAs": "exact",
+      "ipa": [
+        {
+          "ipa": "/ˈplʌmɪŋ/",
+          "locale": "en-GB"
+        },
+        {
+          "ipa": "/ˈplʌmɪŋ/",
+          "locale": "en-US"
+        }
+      ],
+      "compactSenses": [
+        {
+          "partOfSpeech": "n.",
+          "text": "（建筑物的）管路系统，管道设备；管道工程，管子工的工作；<非正式>体内“管道”，排泄系统"
+        }
+      ]
+    },
+    {
+      "test": "optional English details",
+      "passed": true,
+      "headword": "addition",
+      "definitions": 6
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>随译 · 设置</title>
+  </head>
+  <body>
+    <main>
+      <header>
+        <div class="mark" aria-hidden="true">译</div>
+        <div>
+          <p class="overline">SUIYI TRANSLATE</p>
+          <h1>随译</h1>
+        </div>
+        <span class="tag">免费 · Google 语音</span>
+      </header>
+      <p class="intro">
+        <strong>划词即译，阅读继续。</strong
+        ><span>整句翻译 · 点词释义 · 中英朗读</span>
+      </p>
+      <section>
+        <h2>朗读与外观</h2>
+        <label
+          >朗读音色<select id="speech-source" aria-label="朗读音色">
+            <option value="google">Google Translate · 免费在线语音</option>
+            <option value="local">系统本地语音 · 离线</option>
+          </select></label
+        >
+        <p class="hint">
+          Google
+          音色通过免费网页语音入口播放，按保存的语速调节且保持音调；可能受网络和限流影响。
+        </p>
+        <label
+          >朗读速度<select id="rate" aria-label="朗读速度">
+            <option value="0.5">0.5×</option>
+            <option value="0.75">0.75×</option>
+            <option value="1">1×</option>
+            <option value="1.25">1.25×</option>
+            <option value="1.5">1.5×</option>
+          </select></label
+        >
+        <p class="hint">自动保存，重新打开浏览器后继续使用。</p>
+        <label
+          >面板主题<select id="theme" aria-label="面板主题">
+            <option value="system">跟随系统</option>
+            <option value="light">浅色 · 纸页</option>
+            <option value="dark">深色 · 松林</option>
+          </select></label
+        >
+        <p id="voices" class="hint">正在检查本地语音…</p>
+        <button id="test-voice">试听当前英文音色</button>
+      </section>
+      <section>
+        <h2>数据与免费服务</h2>
+        <p class="hint">
+          普通网页默认支持划词。选中英文后点击旁边的翻译图标即可，无需逐站启用。翻译使用
+          Google 无密钥网页接口，失败时尝试 MyMemory
+          匿名免费接口（有每日额度）；简明词义使用有道网页词典，英文详解使用
+          Free
+          Dictionary。只发送主动查询的文字，不发送网页地址。免费服务可能暂时限流或额度耗尽，不会切换到收费服务。
+        </p>
+        <p class="hint">
+          Google
+          朗读仅发送主动朗读的文字。系统语音选项只使用本地声音。无账号、无密钥、无订阅，不接入收费语音服务。
+        </p>
+        <button id="clear">清理本次会话的查询缓存</button>
+        <p class="hint">清理缓存不会重置语速。</p>
+      </section>
+      <p id="status" role="status" aria-live="polite"></p>
+      <footer>随译 0.3.1 · 为英文技术阅读而做</footer>
+    </main>
+    <script type="module" src="./main.ts"></script>
+  </body>
+</html>

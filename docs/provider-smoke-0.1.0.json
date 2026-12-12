@@ -1,0 +1,51 @@
+{
+  "testedAt": "2026-12-12T13:40:21.319Z",
+  "network": "existing macOS system proxy",
+  "results": [
+    {
+      "test": "sentence",
+      "passed": true,
+      "result": "LdapTemplate 类封装了传统 LDAP 编程中涉及的所有管道工作"
+    },
+    {
+      "test": "encapsulates",
+      "passed": true,
+      "headword": "encapsulate",
+      "matchedAs": "base-form",
+      "ipa": [
+        "/ɪnˈkæps(j)ʊˌleɪt/"
+      ],
+      "definitions": 4
+    },
+    {
+      "test": "encapsulate",
+      "passed": true,
+      "headword": "encapsulate",
+      "matchedAs": "exact",
+      "ipa": [
+        "/ɪnˈkæps(j)ʊˌleɪt/"
+      ],
+      "definitions": 4
+    },
+    {
+      "test": "plumbing",
+      "passed": true,
+      "headword": "plumbing",
+      "matchedAs": "exact",
+      "ipa": [
+        "/ˈplʌmɪŋ/"
+      ],
+      "definitions": 5
+    },
+    {
+      "test": "LDAP",
+      "passed": true,
+      "error": "NOT_FOUND"
+    },
+    {
+      "test": "LdapTemplate",
+      "passed": true,
+      "error": "NOT_FOUND"
+    }
+  ]
+}

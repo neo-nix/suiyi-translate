@@ -1,0 +1,36 @@
+{
+  "manifest_version": 3,
+  "name": "随译 · 划词翻译",
+  "description": "划词即译，阅读继续。整句翻译、中文词义和音标，中英朗读与语速记忆。",
+  "version": "0.3.1",
+  "minimum_chrome_version": "120",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage",
+    "contextMenus",
+    "offscreen"
+  ],
+  "host_permissions": ["http://*/*", "https://*/*"],
+  "content_scripts": [
+    {
+      "matches": ["http://*/*", "https://*/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle",
+      "all_frames": false
+    }
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_title": "随译划词翻译 · 设置"
+  },
+  "options_page": "options/index.html",
+  "icons": {
+    "16": "icons/16.png",
+    "48": "icons/48.png",
+    "128": "icons/128.png"
+  }
+}

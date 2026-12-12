@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Spring LDAP · 随译阅读验收</title>
+    <style>
+      body {
+        margin: 0;
+        background: #f4f4ef;
+        color: #27372f;
+        font:
+          17px/1.9 Georgia,
+          serif;
+      }
+      .page {
+        max-width: 960px;
+        margin: 75px auto;
+        padding: 0 32px;
+      }
+      .label {
+        font: 11px sans-serif;
+        letter-spacing: 3px;
+        color: #708477;
+      }
+      h1 {
+        font-size: 48px;
+        font-weight: 400;
+        line-height: 1.2;
+      }
+      p {
+        max-width: 850px;
+      }
+      .bar {
+        font: 13px sans-serif;
+        border-top: 1px solid #d1dbce;
+        padding-top: 20px;
+        margin-top: 32px;
+        color: #708477;
+      }
+      button {
+        padding: 8px 14px;
+        border: 1px solid #bdcdbb;
+        border-radius: 6px;
+        background: transparent;
+        color: inherit;
+        cursor: pointer;
+      }
+      input {
+        padding: 9px;
+        border: 1px solid #bdcdbb;
+      }
+      code {
+        font-size: 14px;
+      }
+      body.dark {
+        background: #1b2420;
+        color: #e2e8db;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="page">
+      <div class="label">READING NOTES / 01</div>
+      <h1>Spring LDAP</h1>
+      <p id="compact-sample">In addition, maps help us find our way.</p>
+      <p>
+        Spring LDAP is a library to simplify LDAP programming in Java, built on
+        the same principles as Spring Jdbc.
+      </p>
+      <p id="sample">
+        The LdapTemplate class encapsulates all the plumbing work involved in
+        traditional LDAP programming, such as creating, looping through
+        NamingEnumerations, handling Exceptions and cleaning up resources.
+      </p>
+      <p>
+        This leaves the programmer to handle the important stuff: what to do
+        with the data. Filters, LDAP paths and attributes can be expressed using
+        a consistent interface.
+      </p>
+      <div class="bar">
+        验收：选中上面的英文 → 点击自动出现的“译”图标 → 点击 addition / maps →
+        调整语速。
+        <p>
+          输入框内应不弹出选区按钮：<input
+            aria-label="不触发划词的输入框"
+            value="Do not translate automatically"
+          />
+        </p>
+        <button id="theme">切换页面明暗</button>
+      </div>
+      <p style="margin-top: 80vh; text-align: right" id="edge-sample">
+        In addition, maps guide our journey.
+      </p>
+    </main>
+    <script>
+      document.getElementById("theme").onclick = () =>
+        document.body.classList.toggle("dark");
+    </script>
+  </body>
+</html>

@@ -1,0 +1,26 @@
+{
+  "name": "suiyi-translate",
+  "version": "0.3.1",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "build": "node scripts/build.mjs",
+    "format": "prettier --write src tests scripts public/manifest.json package.json tsconfig.json 'vite.*.ts' vitest.config.ts test-pages/reading.html",
+    "preview": "node scripts/serve.mjs",
+    "smoke": "node scripts/smoke.mjs"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.3.10",
+    "@types/node": "^26.6.12",
+    "happy-dom": "^21.0.4",
+    "prettier": "^3.10.2",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2",
+    "vitest": "^5.1.2"
+  }
+}

@@ -31,3 +31,6 @@ id_ed25519.*
 # Local editor settings
 .idea/
 .vscode/
+
+# custom local files
+marketing
